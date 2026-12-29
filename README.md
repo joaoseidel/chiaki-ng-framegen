@@ -205,6 +205,9 @@ It stands on other people's work:
 [AGPL-3.0-only with the OpenSSL exception](LICENSES/AGPL-3.0-only-OpenSSL.txt), the same as
 chiaki-ng. Files adapted from Robz Play keep their license headers.
 
+## Code signing policy
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). Starting with chiaki-ng 2.0, the Windows releases are signed, and Windows shows SignPath Foundation as their publisher. See the [Code signing policy](https://chiaki-ng.github.io/chiaki-ng/code-signing-policy/) and the [Privacy Policy](https://chiaki-ng.github.io/chiaki-ng/privacy/).
+
 ## Disclaimer
 
 This project is not endorsed or certified by Sony Interactive Entertainment LLC, and is not
